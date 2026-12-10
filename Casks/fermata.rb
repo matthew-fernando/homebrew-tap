@@ -1,6 +1,6 @@
 cask "fermata" do
-  version "0.4.0"
-  sha256 "c5f51158fe521db292d464214b9d56274153b03ec216da029d12cf5538708887"
+  version "0.5.0"
+  sha256 "3f25e41314f648bea5ac90d139d310a73f6ab1ce23a29c245412eee2068b1f1f"
 
   url "https://github.com/matthew-fernando/Fermata/releases/download/v#{version}/Fermata_#{version}_universal.dmg"
   name "Fermata"
